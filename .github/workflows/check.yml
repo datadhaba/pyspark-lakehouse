@@ -7,6 +7,8 @@ on:
 
 jobs:
   check:
+    # Runs in YOUR copy. Skipped in the Data Dhaba template itself, which is unfinished on purpose.
+    if: github.repository_owner != 'datadhaba'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
